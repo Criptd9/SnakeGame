@@ -1,0 +1,10 @@
+^C:\USERS\SALVATORE\DOCUMENTS\SNAKE\BUILD\CMAKEFILES\4752ACB9BB684E241C43851F4F93F0FC\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Salvatore/Documents/Snake -BC:/Users/Salvatore/Documents/Snake/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Salvatore/Documents/Snake/build/SnakeGame.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
