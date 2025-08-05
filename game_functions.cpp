@@ -69,7 +69,7 @@ void DrawFunction(bool run, std::vector<EmptySpace*>&empty_space_vector, Apple a
         std::cout<<"Score: "<<score;
 
         gotoxy(ROW, COL + 6);
-        std::cout<<"Made by: Salvatore Balestriere";
+        std::cout<<"Made by: CriptD9";
 
         gotoxy(0, COL + 4);
         std::cout<<"Use the arrows to move";
